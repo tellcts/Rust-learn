@@ -43,7 +43,7 @@ mod tests {
              ,
             &[vec![1, 0, 1]
              ,vec![0, 0, 0]
-             ,vec![1, 0, 1]] 
+             ,vec![1, 0, 1]]
     )]
     #[case(
         &mut [vec![0, 1, 2, 0]
@@ -54,11 +54,8 @@ mod tests {
              ,vec![0, 4, 5, 0]
              ,vec![0, 3, 1, 0]]
     )]
-    fn test_set_zeroes(#[case] matrix: &mut [Vec<i32>], #[case] expect: &[Vec<i32>]){
+    fn test_set_zeroes(#[case] matrix: &mut [Vec<i32>], #[case] expect: &[Vec<i32>]) {
         Solution::set_zeroes(matrix);
-        assert_eq!(matrix,expect);
+        assert_eq!(matrix, expect);
     }
-
 }
-
-

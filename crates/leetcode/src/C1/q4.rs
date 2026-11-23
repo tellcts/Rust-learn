@@ -118,25 +118,16 @@ mod tests {
 
     #[apply(test_cases)]
     fn test_find_median_sorted_arrays_1(nums1: Vec<i32>, nums2: Vec<i32>, expect: f64) {
-        assert_eq!(
-            Solution::find_median_sorted_arrays_1(nums1, nums2),
-            expect
-        );
+        assert_eq!(Solution::find_median_sorted_arrays_1(nums1, nums2), expect);
     }
 
     #[apply(test_cases)]
     fn test_find_median_sorted_arrays_2(nums1: Vec<i32>, nums2: Vec<i32>, expect: f64) {
-        assert_eq!(
-            Solution::find_median_sorted_arrays_2(nums1, nums2),
-            expect
-        );
+        assert_eq!(Solution::find_median_sorted_arrays_2(nums1, nums2), expect);
     }
 
     #[apply(test_cases)]
     fn test_find_median_sorted_arrays_3(nums1: Vec<i32>, nums2: Vec<i32>, expect: f64) {
-        assert_eq!(
-            Solution::find_median_sorted_arrays_3(nums1, nums2),
-            expect
-        );
+        assert_eq!(Solution::find_median_sorted_arrays_3(nums1, nums2), expect);
     }
 }
