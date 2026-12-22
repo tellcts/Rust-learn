@@ -1,0 +1,65 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "cargo",
+            "command": "fmt",
+            "args": [
+                "--all",
+                "--",
+                "--check"
+            ],
+            "problemMatcher": [
+                "$rustc"
+            ],
+            "label": "Rust: Format Check"
+        },
+        {
+            "type": "cargo",
+            "command": "clippy",
+            "args": [
+                "--workspace",
+                "--all-targets",
+                "--all-features",
+                "--",
+                "-D",
+                "warnings"
+            ],
+            "problemMatcher": [
+                "$rustc"
+            ],
+            "label": "Rust: Clippy"
+        },
+        {
+            "type": "cargo",
+            "command": "test",
+            "args": [
+                "--workspace",
+                "--all-features"
+            ],
+            "problemMatcher": [
+                "$rustc"
+            ],
+            "label": "Rust: Test"
+        },
+        {
+            "label": "Rust: CI",
+            "dependsOrder": "sequence",
+            "dependsOn": [
+                "Rust: Format Check",
+                "Rust: Clippy",
+                "Rust: Test"
+            ],
+            "problemMatcher": [],
+            "group": {
+                "kind": "test",
+                "isDefault": true
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated",
+                "clear": true
+            }
+        }
+    ]
+}
